@@ -1,0 +1,20 @@
+{
+  "name": "pytest_django",
+  "package": "pytest-django",
+  "version": "1.0.0",
+  "title": "مكتبة pytest_django — مكتبة pytest_django للغة APL للغة APL",
+  "description": "مكتبة pytest_django للغة APL. كلمات عربية للغة APL تلف حزمة pytest_django.",
+  "entry": "pytest_django_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "pytest-django"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "pytest_django"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_django"
+}
